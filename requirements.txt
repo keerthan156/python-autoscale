@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+dask
+distributed
+psutil
+numpy
+pandas
+docker
